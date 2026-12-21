@@ -1,0 +1,7 @@
+Ofs Description Length
+00h Object name   32
+20h PCX filename  12
+2Ch Location       2
+2Eh X coordinate   2
+30h Y coordinate   2
+32h Attributes     1

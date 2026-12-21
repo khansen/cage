@@ -1,0 +1,8 @@
+* text=auto
+# Keep DOS sources, fonts and test inputs byte-for-byte across checkouts.
+*.asm -text
+*.INC -text
+*.cge -text
+*.fnt -text
+*.BIN binary
+objview/format.txt -text
